@@ -15,7 +15,7 @@
   </header>
 
   <h1>Política de privacidade</h1>
-  <p class="muted">Última atualização: 15 de dezembro de 2026.</p>
+  <p class="muted">Última atualização: 17 de dezembro de 2026.</p>
 
   <p>O saffo é um app de encontros para mulheres que amam mulheres. Esta política explica, em linguagem simples, quais
     dados o app usa, para quê, com quem eles são compartilhados e como você controla tudo isso, de acordo com a Lei Geral
@@ -31,6 +31,8 @@
       <tr><td>Localização aproximada</td><td>Mostrar pessoas perto de você. Pedimos só a localização <strong>aproximada</strong> do celular e guardamos a posição arredondada para cerca de 1 km.</td></tr>
       <tr><td>Curtidas, passes, matches, mensagens e reações</td><td>Fazer o app funcionar: o match só existe quando as duas curtiram, e só as duas leem a conversa.</td></tr>
       <tr><td>Bloqueios e denúncias, com as últimas mensagens da conversa denunciada</td><td>Segurança: a moderação usa a conversa para avaliar a denúncia.</td></tr>
+      <tr><td>Código de notificação do celular</td><td>Avisar de mensagens, matches e acenos. O aviso não leva o texto das mensagens.</td></tr>
+      <tr><td>Relatórios técnicos de erro</td><td>Saber quando o app fecha sozinho para corrigir o problema. Vão só o tipo do erro, o modelo do celular e as versões do Android e do app: sem nome, e-mail, endereço IP, telas nem o que você tocou. Dá para desligar em <em>Perfil → Privacidade</em>.</td></tr>
       <tr><td>Selfie de verificação (opcional)</td><td>Conferir que as fotos do perfil são suas. A selfie só é vista pela moderação e é <strong>apagada</strong> assim que é analisada; guardamos só o resultado.</td></tr>
     </tbody>
   </table>
@@ -61,6 +63,9 @@
     <li><strong>Supabase</strong>: banco de dados, armazenamento das fotos e login.</li>
     <li><strong>Brevo</strong>: envio do e-mail com o código de acesso (recebe só o seu e-mail).</li>
     <li><strong>Google</strong>: só se você escolher "Entrar com Google".</li>
+    <li><strong>Google Firebase</strong>: entrega das notificações (recebe o código de notificação do celular e o tipo de
+      aviso, nunca o texto das mensagens).</li>
+    <li><strong>Sentry</strong>: relatórios técnicos de erro, sem dados que identifiquem você (pode ser desligado no app).</li>
   </ul>
   <p>Esses serviços podem guardar dados em servidores fora do Brasil, com as garantias previstas na LGPD para
     transferência internacional. Também podemos fornecer dados a autoridades quando a lei ou uma ordem judicial exigir.</p>
